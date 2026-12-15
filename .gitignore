@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# 置き場所の絶対パスが入るので、各自の Mac で作る（make_quick_action.py）
+*.workflow/
+
+# 自分だけで使う形式
+/table2md/extra/*
+!/table2md/extra/__init__.py
+/tests/test_extra*.py
